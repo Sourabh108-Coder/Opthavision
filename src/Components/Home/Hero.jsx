@@ -92,7 +92,7 @@ export default function Hero() {
         />
 
         <motion.img
-          src="https://png.pngtree.com/png-vector/20260508/ourmid/pngtree-beautiful-blue-eye-with-long-eyelashes-and-detailed-iris-closeup-png-image_19253322.webp" 
+          src="/images/hero_eye_img.webp" 
           alt="Human eye anatomical visualization"
           animate={{ y: [0, -12, 0] }}
           transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}

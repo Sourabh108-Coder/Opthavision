@@ -106,8 +106,7 @@ export default function AnatomyHero() {
 
             <div className="flex aspect-square items-center justify-center overflow-hidden rounded-2xl bg-[#07111f]">
               <div className="text-center">
-                {/* <Eye size={100} strokeWidth={0.8} className="mx-auto text-cyan-300/80" /> */}
-                <img src = "https://i.gifer.com/786g.gif" alt="Eye Preview" className="mx-auto h-80 w-80 rounded-full object-cover" />
+                <img src = "/images/anatomy/3d_eye_preview.gif" alt="Eye Preview" className="mx-auto h-80 w-80 rounded-full object-cover" />
                 <p className="mt-4 text-sm text-slate-400">
                   Interactive 3D Explorer
                 </p>

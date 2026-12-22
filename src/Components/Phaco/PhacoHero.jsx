@@ -107,7 +107,7 @@ export default function PhacoHero() {
             <div className="relative mt-5 flex  items-center justify-center overflow-hidden rounded-2xl border border-white/10 bg-[#07111e]">
 
               <img
-                src="https://thumbs.dreamstime.com/b/detailed-medical-illustration-depicting-cross-sectional-view-human-eye-phacoemulsification-cataract-surgery-434294376.jpg?w=992"
+                src="/images/phaco/phaco_illustration.webp"
                 alt="Educational illustration of cataract surgery"
                 className="h-full w-full object-contain opacity-85"
               />
