@@ -189,7 +189,7 @@ export default function Footer() {
               href="https://github.com/Sourabh108-Coder"
               target="_blank"
               rel="noopener noreferrer"
-              className="font-semibold text-cyan-300 hover:text-cyan-200"
+              className="font-semibold text-cyan-300 text-sm hover:text-cyan-200"
             >
               Sourabh Kumar
             </a>
